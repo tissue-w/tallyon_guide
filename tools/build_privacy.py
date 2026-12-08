@@ -12,8 +12,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LINK = re.compile(r"((?:https?://)?(?:privacy\.kisa\.or\.kr|www\.kopico\.go\.kr))")
 
 
+EMAIL = re.compile(r"([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})")
+
+
 def inline(text: str) -> str:
     out = html.escape(text, quote=False)
+    out = EMAIL.sub(lambda m: f'<a href="mailto:{m.group(1)}">{m.group(1)}</a>', out)
     return LINK.sub(
         lambda m: f'<a href="https://{m.group(1).split("://")[-1]}" rel="noopener">{m.group(1)}</a>', out
     )
