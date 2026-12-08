@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1f23; --muted:#5d6470; --line:#e3e6ea; --accent:#2f7d5b; --bg:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --muted:#a3a9b3; --line:#30343a; --accent:#6cc79b; --bg:#16181b; } }
+  body { margin:0; background:var(--bg); color:var(--fg); word-break:keep-all; overflow-wrap:anywhere; font:16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.5rem; line-height:1.35; margin:0 0 8px; }
+  h2 { font-size:1.1rem; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  .ver { color:var(--muted); font-size:.9rem; margin:0 0 24px; }
+  ul { padding-left:1.2em; margin:0; } li { margin:6px 0; }
+  a { color:var(--accent); }
+  footer { margin-top:40px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>{{TITLE}}</h1>
+{{BODY}}
+<footer><a href="../">Tallyon 안내</a></footer>
+</main>
+</body>
+</html>
